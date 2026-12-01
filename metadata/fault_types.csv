@@ -1,0 +1,35 @@
+major_category,sub_category,fault_name,official_fault_name,affected_layer,description,potential_effect,in_official_catalog
+firewall,acl_drop,ACL drop,firewall_acl_drop,network policy,Access-control policy denies matching traffic.,Selective reachability or application failures.,true
+firewall,cpu_pressure,CPU pressure,firewall_cpu_pressure,host resources,CPU pressure reduces the firewall host's available processing capacity.,Slower packet processing or degraded forwarding.,true
+firewall,default_route_error,Firewall default-route error,firewall_default_route_error,routing policy,The firewall's default forwarding route is incorrect.,Traffic requiring a default route can be misdirected or lost.,true
+firewall,port_block,Port blocking,firewall_port_block,network policy,Traffic associated with a transport service port is denied.,Affected services become unreachable while other traffic may continue.,true
+firewall,rate_limit,Rate limiting,firewall_rate_limit,network,A firewall policy constrains the permitted traffic rate.,Reduced throughput and possible queuing or drops.,true
+firewall,rule_order_error,Policy rule ordering error,firewall_rule_order_error,network policy,Policy evaluation order produces an unintended decision.,Legitimate traffic may be denied or incorrectly permitted.,true
+link,delay,Link delay,link_delay,network,Increased packet transit delay.,Higher application response time and transport latency.,true
+link,loss,Packet loss,link_loss,network,Packets fail to reach the receiving endpoint.,"Retransmissions, reduced throughput or request failures.",true
+link,ndp_failure,Neighbor discovery failure,,IPv6 network,IPv6 neighbor discovery fails to resolve or maintain a required neighbor.,Local-link delivery failure and lost reachability.,false
+link,rate_limit,Rate limiting,link_rate_limit,network,A link or policy constrains the allowed traffic rate.,Reduced throughput and possible queuing or drops.,true
+link,vxlan_misconfig,VXLAN misconfiguration,,overlay network,A VXLAN configuration inconsistency disrupts intended overlay behavior.,Overlay connectivity or delivery failure.,false
+resource,cpu_pressure,CPU pressure,resource_cpu_high,host resources,CPU demand reduces available processing capacity.,"Slower processing, queue buildup or degraded forwarding and service response.",true
+resource,disk_io_pressure,Disk I/O pressure,resource_disk_io_pressure,host resources,Storage I/O demand competes for device capacity.,Longer I/O waits and slower dependent operations.,true
+resource,disk_space_low,Low disk space,resource_disk_space_low,host resources,Insufficient available filesystem space.,Write failures and disruption of dependent processes.,true
+resource,memory_pressure,Memory pressure,resource_memory_pressure,host resources,Available memory becomes constrained.,"Allocation delays, process instability or degraded service response.",true
+resource,process_pressure,Process pressure,resource_process_pressure,host resources,Process activity places pressure on host process-management or scheduling resources.,Reduced host responsiveness or impaired process handling.,true
+resource,softirq_pressure,Softirq pressure,resource_softirq_udp_pressure,host networking,Software-interrupt processing consumes host processing capacity.,Reduced packet-processing capacity or higher latency.,true
+routing,bgp_route_filter,BGP route filtering anomaly,,routing policy,BGP filtering prevents the intended exchange or acceptance of routes.,Missing reachability or unexpected route selection.,false
+routing,bgp_route_flap,BGP route flap,route_bgp_route_flap,routing control plane,BGP route availability or selection changes repeatedly.,Routing instability and intermittent connectivity.,true
+routing,bgp_session_down,BGP session down,route_bgp_session_down,routing control plane,A BGP peering session becomes unavailable.,Route withdrawal and possible loss or change of reachability.,true
+routing,blackhole,Routing blackhole,route_blackhole,routing,Forwarded traffic reaches a path that provides no onward delivery.,Loss of reachability for affected destinations.,true
+routing,long_path_interruption,Multi-hop path interruption,,network path,Disruption of connectivity along a network path spanning multiple hops.,Loss or degradation of end-to-end reachability.,false
+routing,ospf6_cost_anomaly,OSPFv3 cost anomaly,route_ospf6_cost_anomaly,routing control plane,An OSPFv3 interface cost is inconsistent with intended path selection.,Unexpected paths or reduced service quality.,true
+routing,ospf6_interface_flap,OSPFv3 interface flap,,routing control plane,Repeated changes in an interface's availability or participation in OSPFv3.,Adjacency churn and repeated route convergence.,false
+routing,ospf6_neighbor_down,OSPFv3 neighbor down,route_ospf6_neighbor_down,routing control plane,An OSPFv3 neighbor relationship is lost.,Topology reconvergence and possible reachability changes.,true
+routing,route_loop,Routing loop,,routing,Forwarding revisits nodes instead of progressing toward the destination.,"Packet expiry, increased latency and delivery failure.",false
+routing,wrong_default_route,Incorrect default route,route_wrong_default_route,routing,The default route directs unmatched destinations incorrectly.,Misrouting or loss for destinations relying on that route.,true
+routing,wrong_static_route,Incorrect static route,route_wrong_static_route,routing,A configured static route selects an incorrect path.,Traffic misdirection or destination unreachability.,true
+service,auth_error,Authentication error,service_auth_error,application,The authentication service fails to perform the expected authentication behavior or returns errors.,Failed authentication and interrupted access.,true
+service,auth_timeout,Authentication timeout,service_auth_timeout,application,Authentication fails to complete within the expected time.,Login delays and failed dependent operations.,true
+service,dns_down,DNS service unavailable,service_dns_down,application,The DNS service cannot provide expected responses.,Name-resolution failures and dependent service failures.,true
+service,dns_wrong_record,Incorrect DNS record,service_dns_wrong_record,application,DNS returns incorrect record data.,Clients may contact an incorrect endpoint or fail to connect.,true
+service,web_5xx,HTTP server errors,service_web_5xx,application,Web requests receive HTTP server-error responses.,Failed web operations.,true
+service,web_slow,Slow web service,service_web_slow,application,Web service response time is degraded.,Longer requests and possible client timeouts.,true

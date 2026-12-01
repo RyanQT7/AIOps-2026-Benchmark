@@ -1,0 +1,145 @@
+region_id,region_name,node_id,interface_id,interface_uid,interface_role,ipv6_address,prefix_length,telemetry_available,address_evidence,applicable_phases,region_code,ip_configuration,link_local_address,link_local_prefix_length,link_local_scope_id
+beida,Peking University,beida-br-1,ens4,beida-br-1-ens4,inter_site_transit,fd00:100:10::1,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::100:10:1,64,beida-br-1-ens4
+beida,Peking University,beida-br-1,ens5,beida-br-1-ens5,core_network_attachment,fd00:1:20::1,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:20:1,64,beida-br-1-ens5
+beida,Peking University,beida-br-2,ens4,beida-br-2-ens4,inter_site_transit,fd00:100:10::2,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::100:10:2,64,beida-br-2-ens4
+beida,Peking University,beida-br-2,ens5,beida-br-2-ens5,core_network_attachment,fd00:1:20::2,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:20:2,64,beida-br-2-ens5
+beida,Peking University,beida-cr-1,ens4,beida-cr-1-ens4,core_network_attachment,fd00:1:20::11,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:20:11,64,beida-cr-1-ens4
+beida,Peking University,beida-cr-1,ens5,beida-cr-1-ens5,mid_network_attachment,fd00:1:30::1,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:30:1,64,beida-cr-1-ens5
+beida,Peking University,beida-cr-2,ens4,beida-cr-2-ens4,core_network_attachment,fd00:1:20::12,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:20:12,64,beida-cr-2-ens4
+beida,Peking University,beida-cr-2,ens5,beida-cr-2-ens5,mid_network_attachment,fd00:1:30::2,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:30:2,64,beida-cr-2-ens5
+beida,Peking University,beida-fw,ens4,beida-fw-ens4,mid_network_attachment,fd00:1:30::254,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:30:254,64,beida-fw-ens4
+beida,Peking University,beida-fw,ens5,beida-fw-ens5,access_network_attachment,fd00:1:40::254,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:40:254,64,beida-fw-ens5
+beida,Peking University,beida-service-vm-1,ens4,beida-service-vm-1-ens4,access_network_attachment,fd00:1:40::31,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:40:31,64,beida-service-vm-1-ens4
+beida,Peking University,beida-service-vm-1,ens5,beida-service-vm-1-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,beida,not_configured,,,
+beida,Peking University,beida-service-vm-2,ens4,beida-service-vm-2-ens4,access_network_attachment,fd00:1:40::32,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:40:32,64,beida-service-vm-2-ens4
+beida,Peking University,beida-service-vm-2,ens5,beida-service-vm-2-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,beida,not_configured,,,
+beida,Peking University,beida-service-vm-3,ens4,beida-service-vm-3-ens4,access_network_attachment,fd00:1:40::33,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:40:33,64,beida-service-vm-3-ens4
+beida,Peking University,beida-service-vm-3,ens5,beida-service-vm-3-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,beida,not_configured,,,
+beida,Peking University,beida-traffic-vm,ens4,beida-traffic-vm-ens4,access_network_attachment,fd00:1:40::10,64,interface,confirmed_network_design,1|2|3,beida,configured,fe80::1:40:10,64,beida-traffic-vm-ens4
+beida,Peking University,beida-traffic-vm,ens5,beida-traffic-vm-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,beida,not_configured,,,
+chengdu,Chengdu,chengdu-br-1,ens4,chengdu-br-1-ens4,inter_site_transit,fd00:100:10::31,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::100:10:31,64,chengdu-br-1-ens4
+chengdu,Chengdu,chengdu-br-1,ens5,chengdu-br-1-ens5,core_network_attachment,fd00:4:20::1,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:20:1,64,chengdu-br-1-ens5
+chengdu,Chengdu,chengdu-br-2,ens4,chengdu-br-2-ens4,inter_site_transit,fd00:100:10::32,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::100:10:32,64,chengdu-br-2-ens4
+chengdu,Chengdu,chengdu-br-2,ens5,chengdu-br-2-ens5,core_network_attachment,fd00:4:20::2,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:20:2,64,chengdu-br-2-ens5
+chengdu,Chengdu,chengdu-cr-1,ens4,chengdu-cr-1-ens4,core_network_attachment,fd00:4:20::11,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:20:11,64,chengdu-cr-1-ens4
+chengdu,Chengdu,chengdu-cr-1,ens5,chengdu-cr-1-ens5,mid_network_attachment,fd00:4:30::1,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:30:1,64,chengdu-cr-1-ens5
+chengdu,Chengdu,chengdu-cr-2,ens4,chengdu-cr-2-ens4,core_network_attachment,fd00:4:20::12,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:20:12,64,chengdu-cr-2-ens4
+chengdu,Chengdu,chengdu-cr-2,ens5,chengdu-cr-2-ens5,mid_network_attachment,fd00:4:30::2,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:30:2,64,chengdu-cr-2-ens5
+chengdu,Chengdu,chengdu-fw,ens4,chengdu-fw-ens4,mid_network_attachment,fd00:4:30::254,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:30:254,64,chengdu-fw-ens4
+chengdu,Chengdu,chengdu-fw,ens5,chengdu-fw-ens5,access_network_attachment,fd00:4:40::254,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:40:254,64,chengdu-fw-ens5
+chengdu,Chengdu,chengdu-service-vm-1,ens4,chengdu-service-vm-1-ens4,access_network_attachment,fd00:4:40::31,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:40:31,64,chengdu-service-vm-1-ens4
+chengdu,Chengdu,chengdu-service-vm-1,ens5,chengdu-service-vm-1-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,chengdu,not_configured,,,
+chengdu,Chengdu,chengdu-service-vm-2,ens4,chengdu-service-vm-2-ens4,access_network_attachment,fd00:4:40::32,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:40:32,64,chengdu-service-vm-2-ens4
+chengdu,Chengdu,chengdu-service-vm-2,ens5,chengdu-service-vm-2-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,chengdu,not_configured,,,
+chengdu,Chengdu,chengdu-service-vm-3,ens4,chengdu-service-vm-3-ens4,access_network_attachment,fd00:4:40::33,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:40:33,64,chengdu-service-vm-3-ens4
+chengdu,Chengdu,chengdu-service-vm-3,ens5,chengdu-service-vm-3-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,chengdu,not_configured,,,
+chengdu,Chengdu,chengdu-traffic-vm,ens4,chengdu-traffic-vm-ens4,access_network_attachment,fd00:4:40::10,64,interface,confirmed_network_design,1|2|3,chengdu,configured,fe80::4:40:10,64,chengdu-traffic-vm-ens4
+chengdu,Chengdu,chengdu-traffic-vm,ens5,chengdu-traffic-vm-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,chengdu,not_configured,,,
+guangzhou,Guangzhou,guangzhou-br-1,ens4,guangzhou-br-1-ens4,inter_site_transit,fd00:100:10::71,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::100:10:71,64,guangzhou-br-1-ens4
+guangzhou,Guangzhou,guangzhou-br-1,ens5,guangzhou-br-1-ens5,core_network_attachment,fd00:8:20::1,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:20:1,64,guangzhou-br-1-ens5
+guangzhou,Guangzhou,guangzhou-br-2,ens4,guangzhou-br-2-ens4,inter_site_transit,fd00:100:10::72,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::100:10:72,64,guangzhou-br-2-ens4
+guangzhou,Guangzhou,guangzhou-br-2,ens5,guangzhou-br-2-ens5,core_network_attachment,fd00:8:20::2,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:20:2,64,guangzhou-br-2-ens5
+guangzhou,Guangzhou,guangzhou-cr-1,ens4,guangzhou-cr-1-ens4,core_network_attachment,fd00:8:20::11,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:20:11,64,guangzhou-cr-1-ens4
+guangzhou,Guangzhou,guangzhou-cr-1,ens5,guangzhou-cr-1-ens5,mid_network_attachment,fd00:8:30::1,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:30:1,64,guangzhou-cr-1-ens5
+guangzhou,Guangzhou,guangzhou-cr-2,ens4,guangzhou-cr-2-ens4,core_network_attachment,fd00:8:20::12,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:20:12,64,guangzhou-cr-2-ens4
+guangzhou,Guangzhou,guangzhou-cr-2,ens5,guangzhou-cr-2-ens5,mid_network_attachment,fd00:8:30::2,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:30:2,64,guangzhou-cr-2-ens5
+guangzhou,Guangzhou,guangzhou-fw,ens4,guangzhou-fw-ens4,mid_network_attachment,fd00:8:30::254,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:30:254,64,guangzhou-fw-ens4
+guangzhou,Guangzhou,guangzhou-fw,ens5,guangzhou-fw-ens5,access_network_attachment,fd00:8:40::254,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:40:254,64,guangzhou-fw-ens5
+guangzhou,Guangzhou,guangzhou-service-vm-1,ens4,guangzhou-service-vm-1-ens4,access_network_attachment,fd00:8:40::31,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:40:31,64,guangzhou-service-vm-1-ens4
+guangzhou,Guangzhou,guangzhou-service-vm-1,ens5,guangzhou-service-vm-1-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,guangzhou,not_configured,,,
+guangzhou,Guangzhou,guangzhou-service-vm-2,ens4,guangzhou-service-vm-2-ens4,access_network_attachment,fd00:8:40::32,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:40:32,64,guangzhou-service-vm-2-ens4
+guangzhou,Guangzhou,guangzhou-service-vm-2,ens5,guangzhou-service-vm-2-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,guangzhou,not_configured,,,
+guangzhou,Guangzhou,guangzhou-service-vm-3,ens4,guangzhou-service-vm-3-ens4,access_network_attachment,fd00:8:40::33,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:40:33,64,guangzhou-service-vm-3-ens4
+guangzhou,Guangzhou,guangzhou-service-vm-3,ens5,guangzhou-service-vm-3-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,guangzhou,not_configured,,,
+guangzhou,Guangzhou,guangzhou-traffic-vm,ens4,guangzhou-traffic-vm-ens4,access_network_attachment,fd00:8:40::10,64,interface,confirmed_network_design,1|2|3,guangzhou,configured,fe80::8:40:10,64,guangzhou-traffic-vm-ens4
+guangzhou,Guangzhou,guangzhou-traffic-vm,ens5,guangzhou-traffic-vm-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,guangzhou,not_configured,,,
+nanjing,Nanjing,nanjing-br-1,ens4,nanjing-br-1-ens4,inter_site_transit,fd00:100:10::61,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::100:10:61,64,nanjing-br-1-ens4
+nanjing,Nanjing,nanjing-br-1,ens5,nanjing-br-1-ens5,core_network_attachment,fd00:7:20::1,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:20:1,64,nanjing-br-1-ens5
+nanjing,Nanjing,nanjing-br-2,ens4,nanjing-br-2-ens4,inter_site_transit,fd00:100:10::62,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::100:10:62,64,nanjing-br-2-ens4
+nanjing,Nanjing,nanjing-br-2,ens5,nanjing-br-2-ens5,core_network_attachment,fd00:7:20::2,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:20:2,64,nanjing-br-2-ens5
+nanjing,Nanjing,nanjing-cr-1,ens4,nanjing-cr-1-ens4,core_network_attachment,fd00:7:20::11,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:20:11,64,nanjing-cr-1-ens4
+nanjing,Nanjing,nanjing-cr-1,ens5,nanjing-cr-1-ens5,mid_network_attachment,fd00:7:30::1,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:30:1,64,nanjing-cr-1-ens5
+nanjing,Nanjing,nanjing-cr-2,ens4,nanjing-cr-2-ens4,core_network_attachment,fd00:7:20::12,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:20:12,64,nanjing-cr-2-ens4
+nanjing,Nanjing,nanjing-cr-2,ens5,nanjing-cr-2-ens5,mid_network_attachment,fd00:7:30::2,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:30:2,64,nanjing-cr-2-ens5
+nanjing,Nanjing,nanjing-fw,ens4,nanjing-fw-ens4,mid_network_attachment,fd00:7:30::254,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:30:254,64,nanjing-fw-ens4
+nanjing,Nanjing,nanjing-fw,ens5,nanjing-fw-ens5,access_network_attachment,fd00:7:40::254,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:40:254,64,nanjing-fw-ens5
+nanjing,Nanjing,nanjing-service-vm-1,ens4,nanjing-service-vm-1-ens4,access_network_attachment,fd00:7:40::31,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:40:31,64,nanjing-service-vm-1-ens4
+nanjing,Nanjing,nanjing-service-vm-1,ens5,nanjing-service-vm-1-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,nanjing,not_configured,,,
+nanjing,Nanjing,nanjing-service-vm-2,ens4,nanjing-service-vm-2-ens4,access_network_attachment,fd00:7:40::32,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:40:32,64,nanjing-service-vm-2-ens4
+nanjing,Nanjing,nanjing-service-vm-2,ens5,nanjing-service-vm-2-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,nanjing,not_configured,,,
+nanjing,Nanjing,nanjing-service-vm-3,ens4,nanjing-service-vm-3-ens4,access_network_attachment,fd00:7:40::33,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:40:33,64,nanjing-service-vm-3-ens4
+nanjing,Nanjing,nanjing-service-vm-3,ens5,nanjing-service-vm-3-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,nanjing,not_configured,,,
+nanjing,Nanjing,nanjing-traffic-vm,ens4,nanjing-traffic-vm-ens4,access_network_attachment,fd00:7:40::10,64,interface,confirmed_network_design,1|2|3,nanjing,configured,fe80::7:40:10,64,nanjing-traffic-vm-ens4
+nanjing,Nanjing,nanjing-traffic-vm,ens5,nanjing-traffic-vm-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,nanjing,not_configured,,,
+shanghai,Shanghai,shanghai-br-1,ens4,shanghai-br-1-ens4,inter_site_transit,fd00:100:10::51,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::100:10:51,64,shanghai-br-1-ens4
+shanghai,Shanghai,shanghai-br-1,ens5,shanghai-br-1-ens5,core_network_attachment,fd00:6:20::1,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:20:1,64,shanghai-br-1-ens5
+shanghai,Shanghai,shanghai-br-2,ens4,shanghai-br-2-ens4,inter_site_transit,fd00:100:10::52,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::100:10:52,64,shanghai-br-2-ens4
+shanghai,Shanghai,shanghai-br-2,ens5,shanghai-br-2-ens5,core_network_attachment,fd00:6:20::2,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:20:2,64,shanghai-br-2-ens5
+shanghai,Shanghai,shanghai-cr-1,ens4,shanghai-cr-1-ens4,core_network_attachment,fd00:6:20::11,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:20:11,64,shanghai-cr-1-ens4
+shanghai,Shanghai,shanghai-cr-1,ens5,shanghai-cr-1-ens5,mid_network_attachment,fd00:6:30::1,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:30:1,64,shanghai-cr-1-ens5
+shanghai,Shanghai,shanghai-cr-2,ens4,shanghai-cr-2-ens4,core_network_attachment,fd00:6:20::12,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:20:12,64,shanghai-cr-2-ens4
+shanghai,Shanghai,shanghai-cr-2,ens5,shanghai-cr-2-ens5,mid_network_attachment,fd00:6:30::2,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:30:2,64,shanghai-cr-2-ens5
+shanghai,Shanghai,shanghai-fw,ens4,shanghai-fw-ens4,mid_network_attachment,fd00:6:30::254,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:30:254,64,shanghai-fw-ens4
+shanghai,Shanghai,shanghai-fw,ens5,shanghai-fw-ens5,access_network_attachment,fd00:6:40::254,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:40:254,64,shanghai-fw-ens5
+shanghai,Shanghai,shanghai-service-vm-1,ens4,shanghai-service-vm-1-ens4,access_network_attachment,fd00:6:40::31,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:40:31,64,shanghai-service-vm-1-ens4
+shanghai,Shanghai,shanghai-service-vm-1,ens5,shanghai-service-vm-1-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,shanghai,not_configured,,,
+shanghai,Shanghai,shanghai-service-vm-2,ens4,shanghai-service-vm-2-ens4,access_network_attachment,fd00:6:40::32,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:40:32,64,shanghai-service-vm-2-ens4
+shanghai,Shanghai,shanghai-service-vm-2,ens5,shanghai-service-vm-2-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,shanghai,not_configured,,,
+shanghai,Shanghai,shanghai-service-vm-3,ens4,shanghai-service-vm-3-ens4,access_network_attachment,fd00:6:40::33,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:40:33,64,shanghai-service-vm-3-ens4
+shanghai,Shanghai,shanghai-service-vm-3,ens5,shanghai-service-vm-3-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,shanghai,not_configured,,,
+shanghai,Shanghai,shanghai-traffic-vm,ens4,shanghai-traffic-vm-ens4,access_network_attachment,fd00:6:40::10,64,interface,confirmed_network_design,1|2|3,shanghai,configured,fe80::6:40:10,64,shanghai-traffic-vm-ens4
+shanghai,Shanghai,shanghai-traffic-vm,ens5,shanghai-traffic-vm-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,shanghai,not_configured,,,
+shenyang,Shenyang,shenyang-br-1,ens4,shenyang-br-1-ens4,inter_site_transit,fd00:100:10::11,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::100:10:11,64,shenyang-br-1-ens4
+shenyang,Shenyang,shenyang-br-1,ens5,shenyang-br-1-ens5,core_network_attachment,fd00:2:20::1,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:20:1,64,shenyang-br-1-ens5
+shenyang,Shenyang,shenyang-br-2,ens4,shenyang-br-2-ens4,inter_site_transit,fd00:100:10::12,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::100:10:12,64,shenyang-br-2-ens4
+shenyang,Shenyang,shenyang-br-2,ens5,shenyang-br-2-ens5,core_network_attachment,fd00:2:20::2,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:20:2,64,shenyang-br-2-ens5
+shenyang,Shenyang,shenyang-cr-1,ens4,shenyang-cr-1-ens4,core_network_attachment,fd00:2:20::11,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:20:11,64,shenyang-cr-1-ens4
+shenyang,Shenyang,shenyang-cr-1,ens5,shenyang-cr-1-ens5,mid_network_attachment,fd00:2:30::1,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:30:1,64,shenyang-cr-1-ens5
+shenyang,Shenyang,shenyang-cr-2,ens4,shenyang-cr-2-ens4,core_network_attachment,fd00:2:20::12,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:20:12,64,shenyang-cr-2-ens4
+shenyang,Shenyang,shenyang-cr-2,ens5,shenyang-cr-2-ens5,mid_network_attachment,fd00:2:30::2,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:30:2,64,shenyang-cr-2-ens5
+shenyang,Shenyang,shenyang-fw,ens4,shenyang-fw-ens4,mid_network_attachment,fd00:2:30::254,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:30:254,64,shenyang-fw-ens4
+shenyang,Shenyang,shenyang-fw,ens5,shenyang-fw-ens5,access_network_attachment,fd00:2:40::254,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:40:254,64,shenyang-fw-ens5
+shenyang,Shenyang,shenyang-service-vm-1,ens4,shenyang-service-vm-1-ens4,access_network_attachment,fd00:2:40::31,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:40:31,64,shenyang-service-vm-1-ens4
+shenyang,Shenyang,shenyang-service-vm-1,ens5,shenyang-service-vm-1-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,shenyang,not_configured,,,
+shenyang,Shenyang,shenyang-service-vm-2,ens4,shenyang-service-vm-2-ens4,access_network_attachment,fd00:2:40::32,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:40:32,64,shenyang-service-vm-2-ens4
+shenyang,Shenyang,shenyang-service-vm-2,ens5,shenyang-service-vm-2-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,shenyang,not_configured,,,
+shenyang,Shenyang,shenyang-service-vm-3,ens4,shenyang-service-vm-3-ens4,access_network_attachment,fd00:2:40::33,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:40:33,64,shenyang-service-vm-3-ens4
+shenyang,Shenyang,shenyang-service-vm-3,ens5,shenyang-service-vm-3-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,shenyang,not_configured,,,
+shenyang,Shenyang,shenyang-traffic-vm,ens4,shenyang-traffic-vm-ens4,access_network_attachment,fd00:2:40::10,64,interface,confirmed_network_design,1|2|3,shenyang,configured,fe80::2:40:10,64,shenyang-traffic-vm-ens4
+shenyang,Shenyang,shenyang-traffic-vm,ens5,shenyang-traffic-vm-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,shenyang,not_configured,,,
+wuhan,Wuhan,wuhan-br-1,ens4,wuhan-br-1-ens4,inter_site_transit,fd00:100:10::41,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::100:10:41,64,wuhan-br-1-ens4
+wuhan,Wuhan,wuhan-br-1,ens5,wuhan-br-1-ens5,core_network_attachment,fd00:5:20::1,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:20:1,64,wuhan-br-1-ens5
+wuhan,Wuhan,wuhan-br-2,ens4,wuhan-br-2-ens4,inter_site_transit,fd00:100:10::42,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::100:10:42,64,wuhan-br-2-ens4
+wuhan,Wuhan,wuhan-br-2,ens5,wuhan-br-2-ens5,core_network_attachment,fd00:5:20::2,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:20:2,64,wuhan-br-2-ens5
+wuhan,Wuhan,wuhan-cr-1,ens4,wuhan-cr-1-ens4,core_network_attachment,fd00:5:20::11,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:20:11,64,wuhan-cr-1-ens4
+wuhan,Wuhan,wuhan-cr-1,ens5,wuhan-cr-1-ens5,mid_network_attachment,fd00:5:30::1,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:30:1,64,wuhan-cr-1-ens5
+wuhan,Wuhan,wuhan-cr-2,ens4,wuhan-cr-2-ens4,core_network_attachment,fd00:5:20::12,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:20:12,64,wuhan-cr-2-ens4
+wuhan,Wuhan,wuhan-cr-2,ens5,wuhan-cr-2-ens5,mid_network_attachment,fd00:5:30::2,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:30:2,64,wuhan-cr-2-ens5
+wuhan,Wuhan,wuhan-fw,ens4,wuhan-fw-ens4,mid_network_attachment,fd00:5:30::254,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:30:254,64,wuhan-fw-ens4
+wuhan,Wuhan,wuhan-fw,ens5,wuhan-fw-ens5,access_network_attachment,fd00:5:40::254,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:40:254,64,wuhan-fw-ens5
+wuhan,Wuhan,wuhan-service-vm-1,ens4,wuhan-service-vm-1-ens4,access_network_attachment,fd00:5:40::31,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:40:31,64,wuhan-service-vm-1-ens4
+wuhan,Wuhan,wuhan-service-vm-1,ens5,wuhan-service-vm-1-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,wuhan,not_configured,,,
+wuhan,Wuhan,wuhan-service-vm-2,ens4,wuhan-service-vm-2-ens4,access_network_attachment,fd00:5:40::32,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:40:32,64,wuhan-service-vm-2-ens4
+wuhan,Wuhan,wuhan-service-vm-2,ens5,wuhan-service-vm-2-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,wuhan,not_configured,,,
+wuhan,Wuhan,wuhan-service-vm-3,ens4,wuhan-service-vm-3-ens4,access_network_attachment,fd00:5:40::33,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:40:33,64,wuhan-service-vm-3-ens4
+wuhan,Wuhan,wuhan-service-vm-3,ens5,wuhan-service-vm-3-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,wuhan,not_configured,,,
+wuhan,Wuhan,wuhan-traffic-vm,ens4,wuhan-traffic-vm-ens4,access_network_attachment,fd00:5:40::10,64,interface,confirmed_network_design,1|2|3,wuhan,configured,fe80::5:40:10,64,wuhan-traffic-vm-ens4
+wuhan,Wuhan,wuhan-traffic-vm,ens5,wuhan-traffic-vm-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,wuhan,not_configured,,,
+xian,Xi'an,xian-br-1,ens4,xian-br-1-ens4,inter_site_transit,fd00:100:10::21,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::100:10:21,64,xian-br-1-ens4
+xian,Xi'an,xian-br-1,ens5,xian-br-1-ens5,core_network_attachment,fd00:3:20::1,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:20:1,64,xian-br-1-ens5
+xian,Xi'an,xian-br-2,ens4,xian-br-2-ens4,inter_site_transit,fd00:100:10::22,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::100:10:22,64,xian-br-2-ens4
+xian,Xi'an,xian-br-2,ens5,xian-br-2-ens5,core_network_attachment,fd00:3:20::2,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:20:2,64,xian-br-2-ens5
+xian,Xi'an,xian-cr-1,ens4,xian-cr-1-ens4,core_network_attachment,fd00:3:20::11,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:20:11,64,xian-cr-1-ens4
+xian,Xi'an,xian-cr-1,ens5,xian-cr-1-ens5,mid_network_attachment,fd00:3:30::1,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:30:1,64,xian-cr-1-ens5
+xian,Xi'an,xian-cr-2,ens4,xian-cr-2-ens4,core_network_attachment,fd00:3:20::12,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:20:12,64,xian-cr-2-ens4
+xian,Xi'an,xian-cr-2,ens5,xian-cr-2-ens5,mid_network_attachment,fd00:3:30::2,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:30:2,64,xian-cr-2-ens5
+xian,Xi'an,xian-fw,ens4,xian-fw-ens4,mid_network_attachment,fd00:3:30::254,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:30:254,64,xian-fw-ens4
+xian,Xi'an,xian-fw,ens5,xian-fw-ens5,access_network_attachment,fd00:3:40::254,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:40:254,64,xian-fw-ens5
+xian,Xi'an,xian-service-vm-1,ens4,xian-service-vm-1-ens4,access_network_attachment,fd00:3:40::31,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:40:31,64,xian-service-vm-1-ens4
+xian,Xi'an,xian-service-vm-1,ens5,xian-service-vm-1-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,xian,not_configured,,,
+xian,Xi'an,xian-service-vm-2,ens4,xian-service-vm-2-ens4,access_network_attachment,fd00:3:40::32,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:40:32,64,xian-service-vm-2-ens4
+xian,Xi'an,xian-service-vm-2,ens5,xian-service-vm-2-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,xian,not_configured,,,
+xian,Xi'an,xian-service-vm-3,ens4,xian-service-vm-3-ens4,access_network_attachment,fd00:3:40::33,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:40:33,64,xian-service-vm-3-ens4
+xian,Xi'an,xian-service-vm-3,ens5,xian-service-vm-3-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,xian,not_configured,,,
+xian,Xi'an,xian-traffic-vm,ens4,xian-traffic-vm-ens4,access_network_attachment,fd00:3:40::10,64,interface,confirmed_network_design,1|2|3,xian,configured,fe80::3:40:10,64,xian-traffic-vm-ens4
+xian,Xi'an,xian-traffic-vm,ens5,xian-traffic-vm-ens5,no_configured_ip,,,interface,confirmed_network_design,1|2|3,xian,not_configured,,,

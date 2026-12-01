@@ -1,0 +1,82 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1440" height="1120" viewBox="0 0 1440 1120" role="img" aria-labelledby="title desc">
+<title id="title">AIOps 2026 Benchmark normal network design</title>
+<desc id="desc">Regional projection of confirmed eBGP adjacencies and the normal shared-layer-two network design.</desc>
+<rect width="1440" height="1120" fill="#f8fafc"/>
+<style>text{font-family:DejaVu Sans,Arial,sans-serif;fill:#172b4d} .h{font-size:25px;font-weight:bold}.s{font-size:15px}.n{font-size:17px;font-weight:bold}</style>
+<text x="55" y="52" class="h" text-anchor="start">Eight-region eBGP design</text>
+<text x="55" y="80" class="s" text-anchor="start">13 regional neighbor pairs; each has BR-1 to BR-1 and BR-2 to BR-2 eBGP sessions.</text>
+<line x1="720.0" y1="130.0" x2="394.7308806541882" y2="462.88582233137674" stroke="#7185a2" stroke-width="2"/>
+<line x1="720.0" y1="130.0" x2="1045.2691193458118" y2="187.11417766862326" stroke="#7185a2" stroke-width="2"/>
+<line x1="720.0" y1="130.0" x2="720.0" y2="520.0" stroke="#7185a2" stroke-width="2"/>
+<line x1="720.0" y1="130.0" x2="1180.0" y2="325.0" stroke="#7185a2" stroke-width="2"/>
+<line x1="1045.2691193458118" y1="462.88582233137674" x2="720.0" y2="520.0" stroke="#7185a2" stroke-width="2"/>
+<line x1="1045.2691193458118" y1="462.88582233137674" x2="1180.0" y2="325.0" stroke="#7185a2" stroke-width="2"/>
+<line x1="394.73088065418807" y1="187.11417766862326" x2="394.7308806541882" y2="462.88582233137674" stroke="#7185a2" stroke-width="2"/>
+<line x1="394.73088065418807" y1="187.11417766862326" x2="720.0" y2="520.0" stroke="#7185a2" stroke-width="2"/>
+<line x1="260.0" y1="325.0" x2="394.7308806541882" y2="462.88582233137674" stroke="#7185a2" stroke-width="2"/>
+<line x1="260.0" y1="325.0" x2="720.0" y2="520.0" stroke="#7185a2" stroke-width="2"/>
+<line x1="394.7308806541882" y1="462.88582233137674" x2="1045.2691193458118" y2="187.11417766862326" stroke="#7185a2" stroke-width="2"/>
+<line x1="394.7308806541882" y1="462.88582233137674" x2="720.0" y2="520.0" stroke="#7185a2" stroke-width="2"/>
+<line x1="720.0" y1="520.0" x2="1180.0" y2="325.0" stroke="#7185a2" stroke-width="2"/>
+<rect x="626.0" y="102.0" width="188" height="56" rx="8" fill="#e0ecff" stroke="#8da2bf"/>
+<text x="720.0" y="136.0" class="n" text-anchor="middle">Peking University</text>
+<rect x="951.2691193458118" y="159.11417766862326" width="188" height="56" rx="8" fill="#e0ecff" stroke="#8da2bf"/>
+<text x="1045.2691193458118" y="193.11417766862326" class="n" text-anchor="middle">Shenyang</text>
+<rect x="1086.0" y="297.0" width="188" height="56" rx="8" fill="#e0ecff" stroke="#8da2bf"/>
+<text x="1180.0" y="331.0" class="n" text-anchor="middle">Xi'an</text>
+<rect x="951.2691193458118" y="434.88582233137674" width="188" height="56" rx="8" fill="#e0ecff" stroke="#8da2bf"/>
+<text x="1045.2691193458118" y="468.88582233137674" class="n" text-anchor="middle">Chengdu</text>
+<rect x="626.0" y="492.0" width="188" height="56" rx="8" fill="#e0ecff" stroke="#8da2bf"/>
+<text x="720.0" y="526.0" class="n" text-anchor="middle">Wuhan</text>
+<rect x="300.7308806541882" y="434.88582233137674" width="188" height="56" rx="8" fill="#e0ecff" stroke="#8da2bf"/>
+<text x="394.7308806541882" y="468.88582233137674" class="n" text-anchor="middle">Shanghai</text>
+<rect x="166.0" y="297.0" width="188" height="56" rx="8" fill="#e0ecff" stroke="#8da2bf"/>
+<text x="260.0" y="331.0" class="n" text-anchor="middle">Nanjing</text>
+<rect x="300.73088065418807" y="159.11417766862326" width="188" height="56" rx="8" fill="#e0ecff" stroke="#8da2bf"/>
+<text x="394.73088065418807" y="193.11417766862326" class="n" text-anchor="middle">Guangzhou</text>
+<text x="55" y="590" class="h" text-anchor="start">Regional network design</text>
+<text x="55" y="618" class="s" text-anchor="start">Shared layer-two networks. OSPFv3 area 0.0.0.0 runs on BR ens5 and CR ens4 / ens5.</text>
+<line x1="450" y1="725" x2="720" y2="790" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="990" y1="725" x2="720" y2="790" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="450" y1="855" x2="720" y2="790" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="990" y1="855" x2="720" y2="790" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="450" y1="855" x2="720" y2="920" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="990" y1="855" x2="720" y2="920" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="720" y1="980" x2="720" y2="920" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="210" y1="1040" x2="720" y2="1040" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="380" y1="1080" x2="720" y2="1040" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="1060" y1="1080" x2="720" y2="1040" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="1230" y1="1040" x2="720" y2="1040" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="720" y1="980" x2="720" y2="1040" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="450" y1="725" x2="720" y2="660" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<line x1="990" y1="725" x2="720" y2="660" stroke="#7185a2" stroke-width="2" stroke-dasharray="5 4"/>
+<rect x="640" y="641" width="160" height="38" rx="8" fill="#dcf3ef" stroke="#8da2bf"/>
+<text x="720.0" y="666.0" class="n" text-anchor="middle">TRANSIT</text>
+<rect x="370" y="706" width="160" height="38" rx="8" fill="#fff" stroke="#8da2bf"/>
+<text x="450.0" y="731.0" class="n" text-anchor="middle">br-1</text>
+<rect x="910" y="706" width="160" height="38" rx="8" fill="#fff" stroke="#8da2bf"/>
+<text x="990.0" y="731.0" class="n" text-anchor="middle">br-2</text>
+<rect x="640" y="771" width="160" height="38" rx="8" fill="#dcf3ef" stroke="#8da2bf"/>
+<text x="720.0" y="796.0" class="n" text-anchor="middle">CORE</text>
+<rect x="370" y="836" width="160" height="38" rx="8" fill="#fff" stroke="#8da2bf"/>
+<text x="450.0" y="861.0" class="n" text-anchor="middle">cr-1</text>
+<rect x="910" y="836" width="160" height="38" rx="8" fill="#fff" stroke="#8da2bf"/>
+<text x="990.0" y="861.0" class="n" text-anchor="middle">cr-2</text>
+<rect x="640" y="901" width="160" height="38" rx="8" fill="#dcf3ef" stroke="#8da2bf"/>
+<text x="720.0" y="926.0" class="n" text-anchor="middle">MID</text>
+<rect x="640" y="961" width="160" height="38" rx="8" fill="#fff" stroke="#8da2bf"/>
+<text x="720.0" y="986.0" class="n" text-anchor="middle">fw</text>
+<rect x="640" y="1021" width="160" height="38" rx="8" fill="#dcf3ef" stroke="#8da2bf"/>
+<text x="720.0" y="1046.0" class="n" text-anchor="middle">ACCESS</text>
+<rect x="130" y="1021" width="160" height="38" rx="8" fill="#fff" stroke="#8da2bf"/>
+<text x="210.0" y="1046.0" class="n" text-anchor="middle">traffic-vm</text>
+<rect x="300" y="1061" width="160" height="38" rx="8" fill="#fff" stroke="#8da2bf"/>
+<text x="380.0" y="1086.0" class="n" text-anchor="middle">service-vm-1</text>
+<rect x="980" y="1061" width="160" height="38" rx="8" fill="#fff" stroke="#8da2bf"/>
+<text x="1060.0" y="1086.0" class="n" text-anchor="middle">service-vm-2</text>
+<rect x="1150" y="1021" width="160" height="38" rx="8" fill="#fff" stroke="#8da2bf"/>
+<text x="1230.0" y="1046.0" class="n" text-anchor="middle">service-vm-3</text>
+<text x="55" y="655" class="s" text-anchor="start">Solid lines: regional eBGP adjacency</text>
+<text x="55" y="680" class="s" text-anchor="start">Dashed lines: shared L2 attachments</text>
+<text x="55" y="705" class="s" text-anchor="start">FW: static routing and IPv6 forwarding</text>
+</svg>
