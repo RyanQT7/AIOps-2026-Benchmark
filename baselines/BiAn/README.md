@@ -1,6 +1,6 @@
 # BiAn Baseline for AIOps 2026 Benchmark
 
-This is an example adaptation of the BiAn method for the AIOps 2026 Benchmark. It is not an official implementation released by the original paper authors and does not reproduce the complete original system. A simple rolling median/MAD five-sigma detector with per-metric floors and persistence generates candidate events. Candidate evidence ranking and a local BiAn 32B inference step then produce root-cause Top 5 and fault-category predictions. This baseline demonstrates the end-to-end benchmark workflow; it is not presented as a best-performing version.
+This is an example adaptation of the BiAn method for the AIOps 2026 Benchmark. It is not an official implementation released by the original paper authors and does not reproduce the complete original system. A simple rolling median/MAD five-sigma detector with per-metric floors and persistence generates candidate events. Candidate evidence ranking and a local BiAn 32B inference step then produce root-cause Top 5 and fault-category predictions. This baseline demonstrates the end-to-end benchmark workflow.
 
 ## Paper
 
@@ -41,14 +41,14 @@ The runner uses local vLLM inference and does not require an API key. Set `NCCL_
 
 ## Data and run
 
-Keep the public benchmark checkout (including `manifest.csv` and `metadata/`) and downloaded release ZIPs available locally. The adapter reads the ZIPs directly and writes only the selected time interval to the output directory. It uses public Phase 3 telemetry and metadata.
+Keep the public benchmark checkout (including `manifest.csv` and `metadata/`) and downloaded release ZIPs available locally. Export `START_UTC` and `END_UTC` for the desired UTC interval; the end time is exclusive. The adapter reads the ZIPs directly and writes only the selected time interval to the output directory. It uses public Phase 3 telemetry and metadata.
 
 ```bash
 python run.py \
   --data-root /path/to/open_source_v1/data \
   --repo /path/to/AIOps-2026-Benchmark \
-  --start 2026-10-01T04:00:00Z \
-  --end 2026-10-01T10:00:00Z \
+  --start "$START_UTC" \
+  --end "$END_UTC" \
   --model /path/to/DeepSeek-R1-Distill-Qwen-32B \
   --gpus 0,1 \
   --output /path/to/output \
@@ -60,9 +60,5 @@ Times are UTC, and `--end` is exclusive. The selected Phase 3 interval must over
 ## Prediction output
 
 The run writes a frozen `predictions.jsonl` with one record per detected event. Each record contains `prediction_id`, UTC `start_time` and `end_time`, five ranked `root_cause_top5` network-element IDs, and a `fault_category` with `major_category` and `sub_category`. `FROZEN.json` records the prediction hash and model configuration. Candidate evidence ranking is part of the RCA pipeline; the benchmark evaluator and benchmark scoring code are not included.
-
-## Reference run
-
-For 2026-10-01 04:00–10:00 UTC with DeepSeek-R1-Distill-Qwen-32B, the recorded run produced 5,650 point anomalies and 363 candidate events. The benchmark's official internal evaluator reported TP/FP/FN = 4/359/0, Precision 1.10%, Recall 100%, F1 2.18%, and Total Score 53.852. These scores are reported for reference only: the evaluator is not included, so this public code does not independently reproduce official scoring. The result is not a claim of best performance.
 
 This repository contains no benchmark telemetry, ground truth, model weights, or API credentials.
