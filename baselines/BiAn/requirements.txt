@@ -1,0 +1,5 @@
+# Verified with Python 3.12.13 and CUDA 13.0 runtime.
+vllm==0.25.1
+torch==2.11.0
+transformers==5.14.1
+# Data extraction and preparation use the Python standard library.

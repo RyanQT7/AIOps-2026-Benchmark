@@ -1,0 +1,23 @@
+{
+  "detector": {
+    "window_minutes": 120,
+    "minimum_valid_samples": 60,
+    "threshold_sigma": 5.0,
+    "min_persistence": 3,
+    "merge_gap_minutes": 1,
+    "max_event_minutes": 40
+  },
+  "model": {
+    "tensor_parallel_size": 2,
+    "gpu_memory_utilization": 0.85,
+    "max_model_len": 4096,
+    "max_num_seqs": 4,
+    "batch_size": 4,
+    "max_input_tokens": 4096,
+    "max_new_tokens": 384,
+    "temperature": 0.0,
+    "top_p": 1.0,
+    "retries": 2,
+    "seed": 42
+  }
+}

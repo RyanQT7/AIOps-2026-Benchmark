@@ -72,3 +72,7 @@ The normal network design spans eight sites and 72 observed devices and applies 
 ![Normal design of the eight-site IPv6 testbed](docs/topology.svg)
 
 Match `root_cause.network_element_id` to `node_id` in the device inventory. To match interface observations to the interface inventory, use `node_id` and `interface_id` together. [Device inventory](metadata/nodes.csv) · [Interface inventory](metadata/interfaces.csv)
+
+## Baselines
+
+- [BiAn](baselines/BiAn/): an example 5-sigma detection and BiAn inference workflow.

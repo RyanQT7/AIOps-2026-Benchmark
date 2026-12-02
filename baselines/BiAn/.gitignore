@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.env
+.env.*
+outputs/
+runs/
+cache/
+model/
+*.log
+*.jsonl
+*.safetensors
+*.pt
+*.pth
+*.bin

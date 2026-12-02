@@ -28,3 +28,6 @@
 !/docs/NETWORK_TOPOLOGY.md
 !/docs/FAULT_TAXONOMY.md
 !/docs/topology.svg
+!/baselines/
+!/baselines/BiAn/
+!/baselines/BiAn/**

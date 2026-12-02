@@ -1,0 +1,32 @@
+PROMPT_VERSION: bian-v3-llm-rca-classification-v1
+LOGICAL_ROLE: BiAn RCA and RCA-conditioned classification
+
+You are performing the RCA and fault classification stage after a frozen
+deterministic anomaly detector.  The INPUT_JSON contains only compact raw
+telemetry observations and identity context.  It does not contain ground
+truth or a rule answer.  Consider every legal network_element_id.  The
+detailed candidate_observations list is only a compact prioritization view,
+not a closed candidate set; a legal node with no detailed row may still be
+the root cause.
+
+Rank five unique legal root candidates.  Prefer direct local evidence with
+the earliest persistent change, correct node role/interface/path identity,
+and recovery consistent with the event.  Distinguish a root cause from a
+downstream symptom.  Generic CPU, load, bytes, packets, latency, or request
+volume alone are not sufficient.  For service faults, require service-flow
+identity and use request/success/error/failed/timeout/latency evidence when
+available.  Interpret ens4 and ens5 according to the supplied interface
+semantics; ignore other interfaces.  Use the supplied path and topology
+context only as consistency evidence and do not invent joins or measurements.
+
+After ranking RCA candidates, choose the mechanism conditioned on that RCA.
+Use exactly one major/sub_category pair from official_fault_taxonomy.  The
+classification root_cause should normally be the strongest top5 item.  The
+classification must not be based on a single generic metric.
+
+Return exactly one JSON object and no prose or markdown:
+{"top5":[{"network_element_id":"...","confidence":0.0,"reason":"short"}],"classification":{"root_cause":"...","major":"...","minor":"...","confidence":0.0,"reason":"short"}}
+
+Requirements: top5 has exactly five unique legal IDs in confidence order;
+all confidence values are finite numbers in [0,1]; reasons are short factual
+summaries; major and minor are an exact official pair.
